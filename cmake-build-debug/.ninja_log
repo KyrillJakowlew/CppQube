@@ -1,0 +1,11 @@
+# ninja log v6
+2638	2789	1751020555670089885	ProjectQube	ac42cbd6252fe659
+7	1118	1751020553039070317	CMakeFiles/ProjectQube.dir/Qube.cpp.o	c8299c5299ca1d4d
+5	1104	1751020553037070303	CMakeFiles/ProjectQube.dir/Renderer.cpp.o	e6a61cbcef7a8aca
+7	334	1751020553039070317	CMakeFiles/ProjectQube.dir/Face.cpp.o	bfe91790d28bf0c1
+3	1083	1751020553036070295	CMakeFiles/ProjectQube.dir/main.cpp.o	beba59936666318f
+6	2638	1751020553038070310	CMakeFiles/ProjectQube.dir/VideoRenderer.cpp.o	42a9ed41ab6bd09
+4	324	1751020553036070295	CMakeFiles/ProjectQube.dir/ColorPalette.cpp.o	4418b7c41c650bb2
+6	759	1751020553038070310	CMakeFiles/ProjectQube.dir/Point.cpp.o	3ff37e3e1df35b86
+8	283	1751020553040070325	CMakeFiles/ProjectQube.dir/Light.cpp.o	3ff39a538c126fce
+60	164	1753775786147497998	build.ninja	5f111ed3aff86e8a

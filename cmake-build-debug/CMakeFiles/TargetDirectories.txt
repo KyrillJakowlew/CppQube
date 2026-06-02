@@ -1,0 +1,3 @@
+/home/kyrill/CLionProjects/ProjectQube/cmake-build-debug/CMakeFiles/ProjectQube.dir
+/home/kyrill/CLionProjects/ProjectQube/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/kyrill/CLionProjects/ProjectQube/cmake-build-debug/CMakeFiles/rebuild_cache.dir
